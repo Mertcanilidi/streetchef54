@@ -1,0 +1,86 @@
+{
+    "sidebar": {
+        "brand": "Street Chef 54",
+        "dashboard": "Dashboard",
+        "categories": "Categories",
+        "products": "Products",
+        "settings": "Settings",
+        "logout": "Logout"
+    },
+    "pages": {
+        "dashboard": {
+            "title": "Dashboard",
+            "totalProducts": "Total Products",
+            "activeProducts": "Active Products",
+            "passiveProducts": "Passive Products",
+            "totalCategories": "Total Categories",
+            "quickActions": "Quick Actions",
+            "addNewProduct": "Add New Product",
+            "categoriesOverview": "Categories Overview",
+            "items": "items",
+            "noCategories": "No categories found."
+        },
+        "categories": {
+            "title": "Categories",
+            "addButton": "Add Category",
+            "addFormTitle": "Add New Category",
+            "editFormTitle": "Edit Category",
+            "formLabel": "Category Name",
+            "formPlaceholder": "e.g. Burgers, Pizza, Beverages",
+            "addAction": "Add",
+            "updateAction": "Update",
+            "cancelAction": "Cancel",
+            "tableId": "ID",
+            "tableName": "Category Name",
+            "tableActions": "Actions",
+            "emptyState": "No categories found. Add your first category!"
+        },
+        "products": {
+            "title": "Products",
+            "addButton": "Add Product",
+            "tableImage": "Image",
+            "tableName": "Product Name",
+            "tableCategory": "Category",
+            "tablePrice": "Price",
+            "tableStatus": "Status",
+            "tableActions": "Actions",
+            "emptyState": "No products found. Add your first product!",
+            "statusActive": "Active",
+            "statusPassive": "Passive",
+            "pagination": {
+                "previous": "Previous",
+                "next": "Next"
+            }
+        },
+        "settings": {
+            "title": "Settings",
+            "subtitle": "Manage your restaurant settings and preferences",
+            "accountSecurity": "Account Security",
+            "username": "Username",
+            "currentPassword": "Current Password",
+            "newPassword": "New Password",
+            "confirmPassword": "Confirm New Password",
+            "saveButton": "Save Security Changes"
+        }
+    },
+    "actions": {
+        "edit": "Edit",
+        "delete": "Delete",
+        "discount": "Discount",
+        "activate": "Activate",
+        "deactivate": "Deactivate"
+    },
+    "delete": {
+        "product": {
+            "title": "Delete Product",
+            "description": "Are you sure you want to delete this product? This action cannot be undone."
+        },
+        "category": {
+            "title": "Delete Category",
+            "description": "Are you sure you want to delete this category? This action cannot be undone.",
+            "hasProducts": "This category has linked products. You must move these products to another category before deleting."
+        },
+        "cancel": "Cancel",
+        "confirm": "Delete"
+    }
+}

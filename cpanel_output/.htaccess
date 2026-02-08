@@ -1,0 +1,16 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  
+  # Admin Panel SPA Routing
+  RewriteRule ^admin/(.*) /admin/index.html [L]
+
+  # API Proxy (Optional if running node app via cPanel Node selector locally)
+  RewriteRule ^api/(.*) http://localhost:3000/api/$1 [P,L]
+
+  # QR Menu SPA Routing (Fallback)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !^/admin
+  RewriteCond %{REQUEST_URI} !^/api
+  RewriteRule ^ index.html [L]
+</IfModule>

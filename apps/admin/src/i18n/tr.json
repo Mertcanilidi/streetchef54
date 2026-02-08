@@ -1,0 +1,146 @@
+{
+    "sidebar": {
+        "brand": "Street Chef 54",
+        "dashboard": "Panel",
+        "categories": "Kategoriler",
+        "products": "Ürünler",
+        "settings": "Ayarlar",
+        "logout": "Çıkış"
+    },
+    "pages": {
+        "dashboard": {
+            "title": "Panel",
+            "totalProducts": "Toplam Ürün",
+            "activeProducts": "Aktif Ürünler",
+            "passiveProducts": "Pasif Ürünler",
+            "totalCategories": "Toplam Kategori",
+            "quickActions": "Hızlı İşlemler",
+            "addNewProduct": "Yeni Ürün Ekle",
+            "categoriesOverview": "Kategori Özeti",
+            "items": "ürün",
+            "noCategories": "Henüz kategori bulunamadı."
+        },
+        "categories": {
+            "title": "Kategoriler",
+            "addButton": "Kategori Ekle",
+            "addFormTitle": "Yeni Kategori Ekle",
+            "editFormTitle": "Kategoriyi Düzenle",
+            "formLabel": "Kategori Adı",
+            "formPlaceholder": "örn. Burgerler, Pizza, İçecekler",
+            "addAction": "Ekle",
+            "updateAction": "Güncelle",
+            "cancelAction": "İptal",
+            "tableId": "ID",
+            "tableName": "Kategori Adı",
+            "tableActions": "İşlemler",
+            "emptyState": "Henüz kategori bulunamadı. İlk kategorinizi ekleyin!"
+        },
+        "products": {
+            "title": "Ürünler",
+            "addButton": "Ürün Ekle",
+            "tableImage": "Görsel",
+            "tableName": "Ürün Adı",
+            "tableCategory": "Kategori",
+            "tablePrice": "Fiyat",
+            "tableStatus": "Durum",
+            "tableActions": "İşlemler",
+            "emptyState": "Henüz ürün bulunamadı. İlk ürününüzü ekleyin!",
+            "statusActive": "Aktif",
+            "statusPassive": "Pasif",
+            "pagination": {
+                "previous": "Önceki",
+                "next": "Sonraki"
+            },
+            "form": {
+                "editTitle": "Ürün Düzenle",
+                "addTitle": "Yeni Ürün Ekle",
+                "basicInfo": "Temel Bilgiler",
+                "name": "Ürün Adı",
+                "namePlaceholder": "örn. Klasik Burger",
+                "id": "Ürün Kodu",
+                "price": "Fiyat (₺)",
+                "category": "Kategori",
+                "selectCategory": "Kategori Seçin",
+                "imageSection": "Ürün Görseli",
+                "imageUrl": "Görsel URL",
+                "upload": "Yükle",
+                "preview": "Önizleme",
+                "noImage": "Görsel Yok",
+                "mainIngredients": "Ana Malzemeler",
+                "addIngredientPlaceholder": "Malzeme ekle (örn. Dana Köfte)",
+                "extras": "Eklenebilir Malzemeler (Ekstra)",
+                "extraNamePlaceholder": "İsim (örn. Ekstra Peynir)",
+                "extraPricePlaceholder": "Fiyat",
+                "removables": "Çıkarılabilir Malzemeler",
+                "removablePlaceholder": "Malzeme ekle (örn. Soğan)",
+                "portions": "Porsiyon Seçenekleri",
+                "portionNamePlaceholder": "İsim (örn. Büyük)",
+                "portionGramPlaceholder": "Gram",
+                "portionPricePlaceholder": "Fiyat",
+                "discountStatus": "İndirim & Durum",
+                "discountType": "İndirim Tipi",
+                "noDiscount": "İndirim Yok",
+                "percentage": "Yüzde (%)",
+                "amount": "Tutar (₺)",
+                "discountValue": "İndirim Değeri",
+                "activeProduct": "Aktif Ürün",
+                "cancel": "İptal",
+                "save": "Kaydet",
+                "update": "Güncelle",
+                "unknownCategory": "Kategori Bilinmiyor"
+            }
+        },
+        "settings": {
+            "title": "Ayarlar",
+            "subtitle": "Restoran ayarlarınızı ve tercihlerinizi yönetin",
+            "accountSecurity": "Hesap Güvenliği",
+            "username": "Kullanıcı Adı",
+            "currentPassword": "Mevcut Şifre",
+            "newPassword": "Yeni Şifre",
+            "confirmPassword": "Yeni Şifre Tekrar",
+            "saveButton": "Güvenlik Değişikliklerini Kaydet"
+        }
+    },
+    "actions": {
+        "edit": "Düzenle",
+        "delete": "Sil",
+        "discount": "İndirim",
+        "activate": "Aktifleştir",
+        "deactivate": "Pasifleştir"
+    },
+    "delete": {
+        "cancel": "İptal",
+        "confirm": "Sil",
+        "product": {
+            "title": "Ürünü Sil",
+            "description": "Bu ürünü silmek istediğinizden emin misiniz? Bu işlem geri alınamaz."
+        },
+        "category": {
+            "title": "Kategoriyi Sil",
+            "description": "Bu kategoriyi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.",
+            "hasProducts": "Bu kategoriye bağlı ürünler bulunmaktadır. Silmeden önce bu ürünleri başka bir kategoriye taşımalısınız."
+        }
+    },
+    "login": {
+        "title": "Yönetici Girişi",
+        "username": "Kullanıcı Adı",
+        "password": "Şifre",
+        "submit": "Giriş Yap",
+        "invalid": "Hatalı kullanıcı adı veya şifre"
+    },
+    "layout": {
+        "subtitle": "Yönetim Paneli",
+        "logout": "Çıkış Yap"
+    },
+    "settings": {
+        "siteInfo": "Site Bilgileri",
+        "restaurantName": "Restoran Adı",
+        "phone": "Telefon",
+        "email": "E-posta",
+        "address": "Adres",
+        "workingHours": "Çalışma Saatleri"
+    },
+    "permissions": {
+        "noAccess": "Bu işlem için yetkiniz yok"
+    }
+}

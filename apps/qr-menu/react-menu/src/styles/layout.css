@@ -1,0 +1,231 @@
+@import './cart.css';
+
+:root {
+    --bg-color: #1a1a1a;
+    --text-color: #ffffff;
+    --accent-color: #ff9f1c;
+    --secondary-color: #2ec4b6;
+    --header-bg: #0f0f0f;
+    --footer-bg: #0f0f0f;
+    --font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--bg-color);
+}
+
+/* Remove max-width constraint on app-container, let it fill screen */
+/* Remove max-width constraint on app-container, let it fill screen */
+@media (min-width: 1024px) {
+    .app-container {
+        /* Reset max-width to allow full width background */
+        max-width: none;
+        box-shadow: none;
+        margin: 0;
+    }
+}
+
+.page-content {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header-full {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    background-color: var(--header-bg);
+    border-bottom: 1px solid #333;
+}
+
+.header-inner {
+    width: 100%;
+    padding: 1rem 48px;
+    box-sizing: border-box;
+}
+
+.site-header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.site-header-content h1 {
+    margin: 0;
+    font-size: 2rem;
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.site-header-content p {
+    margin: 0.5rem 0 0;
+    font-size: 2rem;
+    opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+    .header-inner {
+        padding: 1rem 16px;
+    }
+}
+
+/* Footer */
+.footer-full {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    background-color: var(--footer-bg);
+    margin-top: 50px;
+    padding: 24px 0;
+}
+
+.footer-contact {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 2rem;
+    padding: 0 1rem 1rem;
+    margin-bottom: 1rem;
+}
+
+.footer-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+}
+
+.footer-link:hover {
+    opacity: 0.8;
+}
+
+.footer-text {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+.footer-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 16px 0;
+    text-align: center;
+    color: #888;
+    font-size: 0.875rem;
+}
+
+@media (max-width: 768px) {
+    .footer-contact {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+}
+
+/* Toast Notification */
+.toast-notification {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--secondary-color);
+    color: #000;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 2000;
+    font-weight: bold;
+    animation: fadeIn 0.3s ease;
+    text-align: center;
+    min-width: 200px;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* Floating Cart */
+/* Floating Cart */
+.floating-cart-container {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+}
+
+.floating-cart-btn {
+    background-color: var(--accent-color);
+    color: #000;
+    border: none;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s, box-shadow 0.2s;
+    position: relative;
+}
+
+.floating-cart-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.floating-cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background-color: #ff3b30;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: bold;
+    min-width: 1.6rem;
+    height: 1.6rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--bg-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

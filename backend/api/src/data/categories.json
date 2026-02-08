@@ -1,0 +1,17 @@
+[
+    {
+        "id": "cat-001",
+        "name": "Burgerler",
+        "isActive": true
+    },
+    {
+        "id": "cat-002",
+        "name": "İçecekler",
+        "isActive": true
+    },
+    {
+        "id": "cat-003",
+        "name": "Yan Lezzetler",
+        "isActive": false
+    }
+]

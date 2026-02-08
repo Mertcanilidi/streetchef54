@@ -1,0 +1,105 @@
+[
+  {
+    "id": "prod-101",
+    "name": "Street Burger",
+    "price": 220,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+    "categoryId": "cat-001",
+    "ingredients": {
+      "main": [
+        "180g Dana Köfte",
+        "Cheddar",
+        "Karamelize Soğan",
+        "Turşu"
+      ],
+      "extras": [
+        {
+          "name": "Ekstra Peynir",
+          "price": 30
+        },
+        {
+          "name": "Jalapeno",
+          "price": 20
+        }
+      ],
+      "removable": [
+        "Soğan",
+        "Turşu"
+      ]
+    },
+    "portions": [
+      {
+        "name": "Normal",
+        "price": 0,
+        "gram": 180
+      },
+      {
+        "name": "Large",
+        "price": 60,
+        "gram": 240
+      }
+    ],
+    "isActive": true,
+    "discount": {
+      "type": "percent",
+      "value": 10
+    }
+  },
+  {
+    "id": "prod-102",
+    "name": "Cheese & Bacon",
+    "price": 260,
+    "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=500&q=60",
+    "categoryId": "cat-001",
+    "ingredients": {
+      "main": [
+        "180g Dana Köfte",
+        "Bacon",
+        "Cheddar",
+        "BBQ Sos"
+      ],
+      "extras": [],
+      "removable": [
+        "BBQ Sos"
+      ]
+    },
+    "portions": [],
+    "isActive": true,
+    "discount": {
+      "type": "percent",
+      "value": 15
+    }
+  },
+  {
+    "id": "prod-201",
+    "name": "Cola Zero",
+    "price": 40,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=500&q=60",
+    "categoryId": "cat-002",
+    "ingredients": {
+      "main": [],
+      "extras": [],
+      "removable": []
+    },
+    "portions": [],
+    "isActive": true,
+    "discount": null
+  },
+  {
+    "id": "prod-301",
+    "name": "Soğan Halkası",
+    "price": 80,
+    "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=500&q=60",
+    "categoryId": "cat-003",
+    "ingredients": {
+      "main": [
+        "8 adet"
+      ],
+      "extras": [],
+      "removable": []
+    },
+    "portions": [],
+    "isActive": true,
+    "discount": null
+  }
+]
